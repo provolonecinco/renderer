@@ -1,0 +1,3 @@
+[submodule "dependencies/tigr"]
+	path = dependencies/tigr
+	url = https://github.com/erkkah/tigr
